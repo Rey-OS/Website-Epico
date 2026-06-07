@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit&family=Six+Caps&display=swap" rel="stylesheet">
 
 <head>
     <meta charset="UTF-8" />
@@ -17,7 +20,7 @@
         <div class="slider">
             <input type="range" id="volumeSlider" class="Slider" min="0" max="1" step="0.05" value="0.2">
         </div>
-        <audio loop autoplay>
+        <audio loop muted autoplay>
             <source src="Audio\TVWorld.mp3" type="audio/mpeg">
         </audio>
         <script>
@@ -38,18 +41,34 @@
 
     <header class="site-header">
 
-        <div class="container">
-            <h1>WebDev Testing.</h1>
-            <p>Este é um site de teste.</p>
-        </div>
+        <center>
+            <div class="container ApearingText">
+                <h1>WebDev Testing.</h1>
+                <p class="ApearingText">Este é um site de teste.</p>
+            </div>
+            <div class="ApearingText">
+                <div class=" wave-text ">
+                    <span style="--i: 0;">✦</span>
+                    <span style="--i: 1;">B</span>
+                    <span style="--i: 2;">e</span>
+                    <span style="--i: 3;">m</span>
+                    <span style="--i: 4;"> </span>
+                    <span style="--i: 5;"> </span>
+                    <span style="--i: 6;">V</span>
+                    <span style="--i: 7;">i</span>
+                    <span style="--i: 8;">n</span>
+                    <span style="--i: 9;">d</span>
+                    <span style="--i: 10;">o</span>
+                    <span style="--i: 11;">!</span>
+                    <span style="--i: 12;">✦</span>
+                </div>
+            </div>
+        </center>
     </header>
-
-
-
 
     <main>
 
-
+        <body class="gradient"></body>
 
         <div class="block">
             <img src="Imagens/Tenna_Dancing.gif" alt="Tenna" class="tenna-image">
@@ -57,21 +76,29 @@
 
         <div class="container">
             <h2>Bloco Epico</h2>
+            <p class="six-caps-regular">PlaceHolder Text. PlaceHolder Text. PlaceHolder Text.</p>
+        </div>
+
+        <div class="container">
+            <h2>Bloco Epico</h2>
             <p>PlaceHolder Text. PlaceHolder Text. PlaceHolder Text.</p>
             <section class="actions">
+                <p> Hello, World!</p>
                 <button id="greetButton">Clicar</button>
                 <p id="greetMessage"></p>
+
+
 
                 <script src="script.js"></script>
             </section>
 
-            <footer class="site-footer">
-                <div class="container">
-
-                    <br> <br> <br> <br> <br> <br> <br> 
+            <div class="site-footer actions">
+                <div class="container ApearingText">
+                    <br> <br> <br> <br> <br> <br> <br>
                     <p>Built as a new static HTML workspace.</p>
                 </div>
-            </footer>
-         </body>
-    </main>
+            </div>
+</body>
+</main>
+
 </html>
